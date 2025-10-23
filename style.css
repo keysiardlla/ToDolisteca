@@ -1,0 +1,208 @@
+/* ====== Global Style ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #E2B59A, #e0f2ff);
+  margin: 0;
+  padding: 40px;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ====== Layout ====== */
+.wrap {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1300px;
+  justify-content: center;
+}
+
+/* ====== Card Style ====== */
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 45%;
+  min-width: 420px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ====== Heading ====== */
+h2 {
+  font-size: 1.8em;
+  text-align: center;
+  color: #DC143C;
+  margin-bottom: 20px;
+}
+
+/* ====== Form Style ====== */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+form input[type="text"],
+form input[type="date"],
+form select {
+  padding: 14px 16px;
+  border: 2px solid #d3e2ff;
+  border-radius: 10px;
+  font-size: 1.1em;
+  outline: none;
+  width: 100%;
+  max-width: 250px;
+  transition: all 0.2s ease;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #DC143C;
+  box-shadow: 0 0 8px rgba(0, 74, 173, 0.3);
+}
+
+form button {
+  background: linear-gradient(135deg, #DC143C, #E2B59A);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+form button:hover {
+  background: linear-gradient(135deg, #DC143C, #E2B59A);
+  transform: scale(1.07);
+}
+
+/* ====== List Section ====== */
+.lists ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lists li {
+  background: white;
+  margin-bottom: 12px;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+  font-size: 1.1em;
+}
+
+.lists li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== Links ====== */
+a {
+  text-decoration: none;
+  color: #DC143C;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #DC143C;
+  text-decoration: underline;
+}
+
+/* ====== Table Style ====== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.05em;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th {
+  background: #DC143C;
+  color: white;
+  padding: 14px;
+  font-size: 1.1em;
+}
+
+td {
+  background: white;
+  text-align: center;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover td {
+  background: #f4f9ff;
+}
+
+/* ====== Done Task ====== */
+.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* ====== Small Text ====== */
+.small {
+  font-size: 0.9em;
+  color: #777;
+}
+
+/* ====== Action Buttons ====== */
+.actions a {
+  background: #eaf2ff;
+  color: #DC143C;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.95em;
+  transition: all 0.2s ease;
+}
+
+.actions a:hover {
+  background:#DC143C;
+  color: white;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 900px) {
+  .wrap {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 90%;
+  }
+  h2 {
+    font-size: 1.6em;
+  }
+}
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  color: #444;
+  font-size: 0.95em;
+  letter-spacing: 0.5px;
+  margin-top: 30px;
+}
